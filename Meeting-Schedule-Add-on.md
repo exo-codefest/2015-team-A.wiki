@@ -73,7 +73,7 @@ Before submitting the form, you can edit any field.
 ![Form before saving](https://github.com/exo-codefest/2015-team-A/blob/master/images/ScheduleForm-before-save.png)
 
 ##Meeting Detail
-The detail of a meeting will display either after a schedule is submitted or when the user clicks the meeting or *View Detail* icon in List view. It contains 2 parts: the upper part shows the vote table per participant. The row of current user is highlighted. The lower part shows the schedule information submitted.
+The detail of a meeting will display either after a schedule is submitted or when the user clicks the meeting or *View Detail* icon in List view. It contains 2 parts: the upper part shows the vote table per participant. The row of current user is highlighted. The lower part shows the schedule information submitted. The organizer will see at the bottom 3 buttons: Edit, Delete, Create Meeting. These functions will be described later.
 
 ![Detail view of a meeting](https://github.com/exo-codefest/2015-team-A/blob/master/images/DetailViewOfNonOrganizer.png)
 
@@ -83,7 +83,7 @@ The user can come back the main page by clicking *Back* button.
 An attendee can vote for the availability by dragging the Yes/No bar. When a user hasn't voted yet, the question marks appear in the corresponding cells.
 
 ##Edit/Delete a schedule
-In detail view, the organizer can update the schedule by clicking *Edit* button. *Delete* button will 
+In detail view, the organizer can update the schedule by clicking *Edit* button. The schedule can be even removed by the organizer with *Delete* icon. 
 
 ##Decide a meeting time
 Only the organizer can select time for a meeting. It is done by checking the right option.
@@ -94,7 +94,9 @@ Only the organizer can select time for a meeting. It is done by checking the rig
 
 ![Event in Calendar application](https://github.com/exo-codefest/2015-team-A/blob/master/images/Calendar-AddedEvent.png)
 
-The item is therefore moved to **Upcoming meetings** tab.
+The item is therefore moved to **Upcoming meetings** tab. The detail view of this meeting contains no longer the vote result. It becomes a read-only meeting.
+
+![Detail view of an upcoming meeting](https://github.com/exo-codefest/2015-team-A/blob/master/images/DetailView-UpcomingMeeting.png)
 
 #Improvements
 * Schedule meeting for a space. The event will be stored in space's calendar instead of personal calendar.
